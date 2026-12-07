@@ -1,6 +1,41 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"RNL":
+  url: https://rencontredunonlineaire.fr/
 
-"PhysRev":
-  url: https://journals.aps.org/
+"MePhy":
+  url: https://mephysociety.wordpress.com/
+
+"JEFS":
+  url: https://jefs.lisn.upsaclay.fr/
+
+"APS":
+  url: https://summit.aps.org/
+
+"JMC2026":
+  url: https://jmc2026.sciencesconf.org/
+
+"BIFD2026":
+  url: https://www.bifd2026.eu/
+
+"EFDC1":
+  url: https://euromech.org/conferences/all-events/efdc1/
+
+"ECS2023":
+  url: https://ecs2023.sciencesconf.org/
+
+"IMA11":
+  url: https://ima11.sciencesconf.org/
+
+"InterFreeze":
+  url: https://interfreeze.sciencesconf.org/
+
+"EFMC14":
+  url: https://www.erasmus.gr/microsites/1240/
+
+"CISM":
+  url: https://www.cism.it/
+
+"PMMH":
+  url: https://www.pmmh.espci.fr/-Home-/
+
+"INPHYNI":
+  url: https://inphyni.univ-cotedazur.fr/

@@ -14,7 +14,7 @@
   - firstname: ["Sylvain", "S."]
     name: "Sylvain Courrech du Pont"
     affiliation: "MSC, Université Paris Cité"
-    url: https://scholar.google.com/citations?hl=en&user=WFkc_M4AAAAJ&view_op=list_works&sortby=pubdate
+    url: https://scholar.google.com/citations?hl=en&user=WFkc_M4AAAAJ&view_op=list_works
 
 "ledda":
   - firstname: ["Pier Giuseppe", "P.G."]
@@ -26,7 +26,7 @@
   - firstname: ["Alice", "A."]
     name: "Alice Marcotte"
     affiliation: "Institut ∂'Alembert, Sorbonne Université"
-    url: https://scholar.google.com/citations?hl=en&user=6PaScuEAAAAJ&view_op=list_works&sortby=pubdate/
+    url: https://scholar.google.com/citations?hl=en&user=6PaScuEAAAAJ&view_op=list_works
 
 "berhanu":
   - firstname: ["Michael", "M."]
@@ -38,4 +38,4 @@
   - firstname: ["Martin", "M."]
     name: "Martin Chaigne"
     affiliation: "LadHyX, Ecole Polytechnique"
-    url: https://scholar.google.com/citations?hl=en&user=mr_cS_8AAAAJ&view_op=list_works&sortby=pubdate
+    url: https://scholar.google.com/citations?hl=en&user=mr_cS_8AAAAJ&view_op=list_works
